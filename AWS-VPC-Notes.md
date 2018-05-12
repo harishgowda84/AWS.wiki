@@ -49,12 +49,26 @@ Custom default security group allows all inbound and outbound traffic.
 So we need to create a subnet and internet gateway is associate with VPC.
 
 User created subnet:
-
 Once you create a subnet it is associated with custom route table and NACL.
 
 IGW:
 Once you create a IGW, it is detached. Attach it to custom VPC.
 Now you can attach route table to IGW.
+
+User created route table:
+Only local traffic from subnet is allowed.
+Associated with default subnets not associated with any route table for VPC. Else nothing is associated.
+
+User created security groups.
+ No inbound rules enabled
+ Only outbound rules enabled
+
+User created NACL
+ Inbound is denied
+ Outbound is denied
+
+
+
 
 
 
