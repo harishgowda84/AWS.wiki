@@ -1,5 +1,7 @@
 # Virtual Private Cloud:
+
    Virtual environment in cloud.
+
     Logically isolated from other VPC's.
    launch aws resources in virtual network you define with benefits of using scalable infrastructure in AWS.
     Each region is split into multiple availability zones.
@@ -94,4 +96,18 @@ IP addressing:
   255- Last IP
 
 Internet Gateway:
- It is the gateway through which your VPC communicates with the internet
+
+ It is the gateway through which your VPC communicates with the internet and other AWS service
+
+ It is horizontally scaled, redundant and highly available VPC component
+ It performs NAT between public and private addresses.
+
+Security Groups:
+
+ It is a virtual firewal
+ It controls traffic at the virtual server level
+    Specifically at the network interface level
+Stateful,return traffic, of allowed inbound traffic is allowed, even if no rules are configured.
+Can have only permit rules,cannot configure permit rules
+Implicit deny rule at the end.
+
