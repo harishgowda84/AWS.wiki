@@ -10,7 +10,8 @@ Virtual Private Cloud:
 *     AWS client has full control over resources in AWS.
 
     **Components of VPC:**
-* CIDR and IP address range subnets.
+
+*     CIDR and IP address range subnets.
 *     Implied routers. Subnets can communicate with each other using routers within VPC.
 *     Router table
 *     Internet gateways.
@@ -18,7 +19,7 @@ Virtual Private Cloud:
 *     NACL : Subnet level
 *     Virtual gateway: VPC to connect to headquarters.
     
-**Default VPC:**
+  **Default VPC:**
 *   Default CIDR block range is assigned.
 *    Default subnet in each availabilty zone.
 *    Default route table is created.
