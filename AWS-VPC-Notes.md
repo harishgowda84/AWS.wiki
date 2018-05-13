@@ -111,3 +111,11 @@ Stateful,return traffic, of allowed inbound traffic is allowed, even if no rules
 Can have only permit rules,cannot configure permit rules
 Implicit deny rule at the end.
 
+EC2 instance created without specifying security group will be assigned default security group.
+Each VPC created will have default security group, you cannot delete a default security group.
+Security groups have VPC resources,hence different EC2 instances belonging to different AZ can have same
+security groups.
+Changes to security groups can take immediately.
+
+
+
