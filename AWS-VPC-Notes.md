@@ -2,9 +2,9 @@
 
    Virtual environment in cloud.
 
-    Logically isolated from other VPC's.
+   Logically isolated from other VPC's.
 
-   launch aws resources in virtual network you define with benefits of using scalable infrastructure in AWS.
+   Launch aws resources in virtual network you define with benefits of using scalable infrastructure in AWS.
 
 Each region is split into multiple availability zones.
 
